@@ -1,5 +1,31 @@
 This page provides details regarding the service methods that are exposed by the DomainTools DXL Python Service. When a DXL Request message is received, each of these methods will invoke the corresponding DomainTools API method (via HTTPS) and return the result as a DXL Response message.
 
+## Account Information
+
+Provides a quick and easy way to get a snapshot of API product usage for an account.
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/account_information`
+* **Request Fields**  
+  * None
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/account-information/)
+
+## Brand Monitor
+
+Searches across all new domain registrations worldwide, and return result sets consisting of domain names that contain a customer's brand or monitored word/string. 
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/brand_monitor`
+* **Request Fields**  
+  * None
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/brand-monitor/)
+
 ## Domain Profile
 
 Provides basic domain name registration details and a preview of additional data available from DomainTools membership and report products.
