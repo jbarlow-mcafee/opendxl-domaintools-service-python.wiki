@@ -22,7 +22,11 @@ Searches across all new domain registrations worldwide, and return result sets c
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/brand_monitor`
 * **Request Fields**  
-  * None
+  (See DomainTools Documentation for field details)
+  * `query` : (Required)
+  * `exclude` : (Optional)
+  * `domain_status` : (Optional)
+  * `days_back` : (Optional)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -50,7 +54,7 @@ Searches for domain names that match the specific request query string.
   * `/opendxl-domaintools/service/domaintools/domain_search`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
+  * `query` : (Required)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -64,7 +68,7 @@ Provides a list of domain names that are similar to the words in a request query
   * `/opendxl-domaintools/service/domaintools/domain_suggestions`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
+  * `query` : (Required)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -78,7 +82,7 @@ Provides a list of domain names that share the same Internet host (i.e. the same
   * `/opendxl-domaintools/service/domaintools/host_domains`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `ip` :(Required)
+  * `ip` : (Required)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -92,7 +96,7 @@ Provides a list of domain names that share the same Internet host (i.e. the same
   * `/opendxl-domaintools/service/domaintools/reverse_ip`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `domain` : domain(Required)
+  * `domain` : (Required)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
