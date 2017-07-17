@@ -1,5 +1,7 @@
 This page provides details regarding the service methods that are exposed by the DomainTools DXL Python Service. When a DXL Request message is received, each of these methods will invoke the corresponding DomainTools API method (via HTTPS) and return the result as a DXL Response message.
 
+The service utilizes the [Python wrapper for the DomainTools API](https://github.com/DomainTools/api-python)
+
 ## Account Information
 
 Provides a quick and easy way to get a snapshot of API product usage for an account.
