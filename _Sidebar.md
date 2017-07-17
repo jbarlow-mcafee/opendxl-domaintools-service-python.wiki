@@ -6,3 +6,10 @@
 * [[Prerequisites]]
 * [Latest Release](https://github.com/opendxl/opendxl-domaintools-service-python/releases)
 * [[FAQ]]
+
+**Documentation**
+
+  * [Release Documentation](https://opendxl.github.io/opendxl-domaintools-service-python/pydoc) 
+    * (Steps to install, configure, and run the service)
+  * [Docker Support](https://opendxl.github.io/opendxl-domaintools-service-python/pydoc/docker.html)
+    * (Steps to run the service in a Docker container)
