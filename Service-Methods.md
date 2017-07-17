@@ -55,6 +55,16 @@ Searches for domain names that match the specific request query string.
 * **Request Fields**  
   (See DomainTools Documentation for field details)
   * `query` : (Required)
+  * `exclude_query` : (Optional)
+  * `max_length` : (Optional)
+  * `min_length` : (Optional)
+  * `has_hyphen` : (Optional)
+  * `has_number` : (Optional)
+  * `active_only` : (Optional)
+  * `deleted_only` : (Optional)
+  * `anchor_left` : (Optional)
+  * `anchor_right` : (Optional) 
+  * `page` : (Optional)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
