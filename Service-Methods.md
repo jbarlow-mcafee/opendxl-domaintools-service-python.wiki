@@ -92,7 +92,7 @@ Provides a list of changes that have occurred in a Domain Name's registrar, IP a
   * `/opendxl-domaintools/service/domaintools/hosting_history`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
+  * `query` : (Required)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -136,7 +136,7 @@ Searches the daily activity of all our monitored TLDs on any given IP address.
   * `/opendxl-domaintools/service/domaintools/ip_monitor`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
+  * `query` : (Required)
   * `days_back` : (Optional)
   * `page` : (Optional)
 * **Response Fields**
@@ -152,7 +152,7 @@ Searches the ownership (Whois) records of IP address allocations for specific se
   * `/opendxl-domaintools/service/domaintools/ip_registrant_monitor`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
+  * `query` : (Required)
   * `country` : (Optional)
   * `server` : (Optional)
   * `include_total_count` : (Optional)
@@ -172,7 +172,7 @@ Only available via user's Enterprise Membership for qualified Iris customers.
   * `/opendxl-domaintools/service/domaintools/iris`
 * **Request Fields**  
   (See DomainTools Documentation for field details).At least one of the following has to be specified.
-  * `domain` :(Required)
+  * `domain` : (Required)
   * `ip` : (Optional)
   * `email` : (Optional)
   * `nameserver_host` : (Optional)
@@ -193,7 +193,7 @@ Searches the daily activity of all our monitored TLDs on any given name server.
   * `/opendxl-domaintools/service/domaintools/name_server_monitor`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
+  * `query` : (Required)
   * `days_back` : (Optional)
   * `page` : (Optional)
 * **Response Fields**
@@ -209,7 +209,7 @@ Provides parsed information extracted from the raw Whois record.
   * `/opendxl-domaintools/service/domaintools/parsed_whois`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
+  * `query` : (Required)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -217,14 +217,15 @@ Provides parsed information extracted from the raw Whois record.
 
 ## PhishEye
 
-Provides programmatic access to daily monitor results from the DomainTools PhishEye product. 
+PhishEye Domain List returns domain results for monitored terms 
 Also see [PhishEye Term List](#PhishEye-Term-List) below
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/phisheye`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
+  * `query` : (Required)
+  * `days_back` : (Optional)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -238,7 +239,8 @@ Provides a list of terms that are set up for this account.
   * `/opendxl-domaintools/service/domaintools/phisheye_term_list`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
+  * `query` : (Required)
+  * `include_inactive` : (Optional)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -252,7 +254,10 @@ Searches the ownership (Whois) records of domain names for specific search terms
   * `/opendxl-domaintools/service/domaintools/registrant_monitor`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
+  * `query` : (Required)
+  * `exclude` : (Optional)
+  * `days_back` : (Optional)
+  * `limit` : (Optional)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -260,14 +265,14 @@ Searches the ownership (Whois) records of domain names for specific search terms
 
 ## Reputation
 
-The Reputation API is only available via Enterprise Solutions team, and is not included in a membership. Contact sales@domaintools.com for more details.
+The Reputation API is only available via Enterprise Solutions team, and is not included in a membership.See DomainTools Documentation for more details
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/reputation`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
-  * 'include_reasons':(Optional) 
+  * `query` : (Required)
+  * 'include_reasons': (Optional) 
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -280,8 +285,14 @@ Provides a list of IP ranges that are owned by an Organization.
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/reverse_ip_whois`
 * **Request Fields**  
-  (See DomainTools Documentation for field details)
-  * `query` :(Required)
+  (See DomainTools Documentation for field details). 
+  * `query` : (Required for lists of ranges)
+  * `ip` : (Required for single IP result)
+  * 'country': (Optional)
+  * 'server': (Optional)
+  * 'include_total_count': (Optional)
+  * 'page': (Optional)
+  * 'ip_version': (Optional)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -311,6 +322,9 @@ Provides a list of domain names that share the same Registrant Information.
 * **Request Fields**  
   (See DomainTools Documentation for field details)
   * `query` :(Required)
+  * `exclude` :(Optional)
+  * `scope` :(Optional)
+  * `mode` :(Optional)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
