@@ -215,7 +215,7 @@ Provides parsed information extracted from the raw Whois record.
 * **DomainTools Documentation**
   * [API Documentation](https://www.domaintools.com/resources/api-documentation/parsed-whois/)
 
-## PhishEye
+## PhishEye Domain List
 
 PhishEye Domain List returns domain results for monitored terms 
 Also see [PhishEye Term List](#PhishEye-Term-List) below
