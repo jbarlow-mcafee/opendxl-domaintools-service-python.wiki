@@ -164,14 +164,14 @@ Searches the daily activity of all our monitored TLDs on any given name server.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
-  * [API Documentation](https://www.domaintools.com/resources/api-documentation/name_server_monitor/)
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/name-server-monitor/)
 
 ## Parsed Whois
 
 Provides parsed information extracted from the raw Whois record. 
 
 * **DXL Request Topic**
-  * `/opendxl-domaintools/service/domaintools/parsed-whois`
+  * `/opendxl-domaintools/service/domaintools/parsed_whois`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
   * `query` :(Required)
@@ -214,7 +214,7 @@ Provides a list of terms that are set up for this account.
 Searches the ownership (Whois) records of domain names for specific search terms. 
 
 * **DXL Request Topic**
-  * `/opendxl-domaintools/service/domaintools/registrant-monitor`
+  * `/opendxl-domaintools/service/domaintools/registrant_monitor`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
   * `query` :(Required)
@@ -250,14 +250,14 @@ Provides a list of IP ranges that are owned by an Organization.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
-  * [API Documentation](https://www.domaintools.com/resources/api-documentation/reverse_ip_whois/)
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/reverse-ip-whois/)
 
 ## Reverse Name Server
 
 Provides a list of domain names that share the same primary or secondary name server.
 
 * **DXL Request Topic**
-  * `/opendxl-domaintools/service/domaintools/reverse-name-server`
+  * `/opendxl-domaintools/service/domaintools/reverse_name_server`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
   * `query` :(Required)
@@ -272,7 +272,7 @@ Provides a list of domain names that share the same primary or secondary name se
 Provides a list of domain names that share the same Registrant Information. 
 
 * **DXL Request Topic**
-  * `/opendxl-domaintools/service/domaintools/reverse-whois`
+  * `/opendxl-domaintools/service/domaintools/reverse_whois`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
   * `query` :(Required)
