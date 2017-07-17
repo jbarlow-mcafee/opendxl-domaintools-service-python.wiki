@@ -13,9 +13,9 @@ Provides basic domain name registration details and a preview of additional data
   * [API Documentation](https://www.domaintools.com/resources/api-documentation/domain-profile/)
  
 ## Domain Search
-Searches for domain names that match the specific search string.
+Searches for domain names that match the specific request query string.
 * **DXL Request Topic**
-  * `/opendxl-domaintools/service/domaintools/domain_profile`
+  * `/opendxl-domaintools/service/domaintools/domain_search`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
   * `query` : (Required)
@@ -23,3 +23,15 @@ Searches for domain names that match the specific search string.
   * See DomainTools Documentation
 * **DomainTools Documentation**
   * [API Documentation](https://www.domaintools.com/resources/api-documentation/domain-search/)
+
+## Domain Suggestions
+Provides a list of domain names that are similar to the words in a request query string.
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/domain_suggestions`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` : (Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/domain_suggestions/)
