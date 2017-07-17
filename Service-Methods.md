@@ -84,6 +84,20 @@ Provides a list of domain names that are similar to the words in a request query
 * **DomainTools Documentation**
   * [API Documentation](https://www.domaintools.com/resources/api-documentation/domain-suggestions/)
 
+## Hosting History
+
+Provides a list of changes that have occurred in a Domain Name's registrar, IP address, and name servers.
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/hosting_history`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/hosting-history/)
+
 ## Host Domains
 
 Provides a list of domain names that share the same Internet host (i.e. the same IP address).
@@ -111,20 +125,6 @@ Provides a list of domain names that share the same Internet host (i.e. the same
   * See DomainTools Documentation
 * **DomainTools Documentation**
   * [API Documentation](https://www.domaintools.com/resources/api-documentation/reverse-ip/)
-
-## Hosting History
-
-Provides a list of changes that have occurred in a Domain Name's registrar, IP address, and name servers.
-
-* **DXL Request Topic**
-  * `/opendxl-domaintools/service/domaintools/hosting_history`
-* **Request Fields**  
-  (See DomainTools Documentation for field details)
-  * `query` :(Required)
-* **Response Fields**
-  * See DomainTools Documentation
-* **DomainTools Documentation**
-  * [API Documentation](https://www.domaintools.com/resources/api-documentation/hosting-history/)
 
 ## IP Monitor
 
