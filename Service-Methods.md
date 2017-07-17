@@ -66,7 +66,7 @@ Provides a list of domain names that are similar to the words in a request query
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
-  * [API Documentation](https://www.domaintools.com/resources/api-documentation/domain_suggestions/)
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/domain-suggestions/)
 
 ## Host Domains
 
