@@ -21,4 +21,4 @@
     * [Search](Service-Methods#domain-search)
     * [Suggestions](Service-Methods#domain-suggestions)
   * IP
-    * [Monitor](Service-Methods#IP-Monitor)
+    * [Monitor](Service-Methods#ip-monitor)
