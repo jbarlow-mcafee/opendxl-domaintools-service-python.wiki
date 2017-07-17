@@ -13,3 +13,9 @@
     * (Steps to install, configure, and run the service)
   * [Docker Support](https://opendxl.github.io/opendxl-domaintools-service-python/pydoc/docker.html)
     * (Steps to run the service in a Docker container)
+
+**Service Methods**
+
+  * Domain
+    * [Profile](Service-Methods#domain_profile)
+
