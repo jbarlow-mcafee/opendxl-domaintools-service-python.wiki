@@ -17,5 +17,5 @@
 **Service Methods**
 
   * Domain
-    * [Profile](Service-Methods#domain_profile)
+    * [Profile](Service-Methods#domain-profile)
 
