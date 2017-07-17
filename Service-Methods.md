@@ -128,7 +128,7 @@ Enables bulk enrichment of a list of domains with parsed domain and infrastructu
 
 ## Name Server Monitor
 
-Enables bulk enrichment of a list of domains with parsed domain and infrastructure profiles sourced from the Iris database. It also provides a multivariate search across several of the most commonly-used Iris data fields.
+Searches the daily activity of all our monitored TLDs on any given name server. 
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/name_server_monitor`
@@ -139,4 +139,18 @@ Enables bulk enrichment of a list of domains with parsed domain and infrastructu
   * See DomainTools Documentation
 * **DomainTools Documentation**
   * [API Documentation](https://www.domaintools.com/resources/api-documentation/name_server_monitor/)
+
+## Parsed Whois
+
+Provides parsed information extracted from the raw Whois record. 
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/parsed-whois`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/parsed-whois/)
 
