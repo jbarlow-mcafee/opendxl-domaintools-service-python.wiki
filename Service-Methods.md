@@ -183,3 +183,105 @@ Provides a list of terms that are set up for this account.
 * **DomainTools Documentation**
   * [API Documentation](https://www.domaintools.com/resources/api-documentation/phisheye/)
 
+## Registrant Monitor
+
+Searches the ownership (Whois) records of domain names for specific search terms. 
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/registrant-monitor`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/registrant-monitor/)
+
+## Reputation
+
+The Reputation API is only available via Enterprise Solutions team, and is not included in a membership. Contact sales@domaintools.com for more details.
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/reputation`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+  * 'include_reasons':(Optional) 
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/reputation/)
+
+## Reverse IP Whois
+
+Provides a list of IP ranges that are owned by an Organization.
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/reverse_ip_whois`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/reverse_ip_whois/)
+
+## Reverse Name Server
+
+Provides a list of domain names that share the same primary or secondary name server.
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/reverse-name-server`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+  * `limit` :(Optional)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/reverse-name-server/)
+
+## Reverse Whois
+
+Provides a list of domain names that share the same Registrant Information. 
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/reverse-whois`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/reverse-whois/)
+
+## Whois Lookup
+
+Provides the ownership record for a domain name or IP address with basic registration details. 
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/whois`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/whois-lookup/)
+
+## Whois History
+
+Provides a list of historic Whois records for a domain name.
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/whois_history`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/whois-history/)
+
+
+
