@@ -18,4 +18,6 @@
 
   * Domain
     * [Profile](Service-Methods#domain-profile)
+    * [Search](Service-Methods#domain-search)
+    * [Suggestions](Service-Methods#domain-suggestions)
 
