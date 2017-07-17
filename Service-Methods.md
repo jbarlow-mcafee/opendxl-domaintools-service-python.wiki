@@ -44,7 +44,7 @@ Provides a list of domain names that are similar to the words in a request query
 
 ## Host Domains
 
-The Reverse IP API provides a list of domain names that share the same Internet host (i.e. the same IP address). You can request an IP address directly, or you can provide a domain name; if you provide a domain name, the API will respond with the list of other domains that share the same IP.
+Provides a list of domain names that share the same Internet host (i.e. the same IP address).
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/host_domains`
@@ -58,7 +58,7 @@ The Reverse IP API provides a list of domain names that share the same Internet 
 
 ## Reverse IP
 
-The Reverse IP API provides a list of domain names that share the same Internet host (i.e. the same IP address). You can request an IP address directly, or you can provide a domain name; if you provide a domain name, the API will respond with the list of other domains that share the same IP.
+Provides a list of domain names that share the same Internet host (i.e. the same IP address). You can request an IP address directly, or you can provide a domain name; if you provide a domain name, the API will respond with the list of other domains that share the same IP.
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/reverse_ip`
@@ -111,3 +111,32 @@ Searches the ownership (Whois) records of IP address allocations for specific se
   * See DomainTools Documentation
 * **DomainTools Documentation**
   * [API Documentation](https://www.domaintools.com/resources/api-documentation/ip-registrant-monitor/)
+
+## Iris
+
+Enables bulk enrichment of a list of domains with parsed domain and infrastructure profiles sourced from the Iris database. It also provides a multivariate search across several of the most commonly-used Iris data fields.
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/iris`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/iris/)
+
+## Name Server Monitor
+
+Enables bulk enrichment of a list of domains with parsed domain and infrastructure profiles sourced from the Iris database. It also provides a multivariate search across several of the most commonly-used Iris data fields.
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/name_server_monitor`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/name_server_monitor/)
+
