@@ -86,7 +86,7 @@ Provides a list of changes that have occurred in a Domain Name's registrar, IP a
 
 ## IP Monitor
 
-Provides basic domain name registration details and a preview of additional data available from DomainTools membership and report products.
+Searches the daily activity of all our monitored TLDs on any given IP address.
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/ip_monitor`
@@ -97,3 +97,17 @@ Provides basic domain name registration details and a preview of additional data
   * See DomainTools Documentation
 * **DomainTools Documentation**
   * [API Documentation](https://www.domaintools.com/resources/api-documentation/ip-monitor/)
+
+## IP Registrant Monitor
+
+Searches the ownership (Whois) records of IP address allocations for specific search terms.
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/ip_registrant_monitor`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/ip-registrant-monitor/)
