@@ -35,3 +35,29 @@ Provides a list of domain names that are similar to the words in a request query
   * See DomainTools Documentation
 * **DomainTools Documentation**
   * [API Documentation](https://www.domaintools.com/resources/api-documentation/domain_suggestions/)
+
+## Host Domains
+The Reverse IP API provides a list of domain names that share the same Internet host (i.e. the same IP address). You can request an IP address directly, or you can provide a domain name; if you provide a domain name, the API will respond with the list of other domains that share the same IP.
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/host_domains`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` : (Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/reverse-ip/)
+
+## Reverse IP
+The Reverse IP API provides a list of domain names that share the same Internet host (i.e. the same IP address). You can request an IP address directly, or you can provide a domain name; if you provide a domain name, the API will respond with the list of other domains that share the same IP.
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/reverse_ip`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` : (Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/reverse-ip/)
