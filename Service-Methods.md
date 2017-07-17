@@ -101,6 +101,7 @@ Provides a list of changes that have occurred in a Domain Name's registrar, IP a
 ## Host Domains
 
 Provides a list of domain names that share the same Internet host (i.e. the same IP address).
+Also see [Reverse IP](#reverse-ip) below
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/host_domains`
@@ -121,6 +122,7 @@ Provides a list of domain names that share the same Internet host (i.e. the same
 * **Request Fields**  
   (See DomainTools Documentation for field details)
   * `domain` : (Required)
+  * `limit` : (Optional)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -135,6 +137,8 @@ Searches the daily activity of all our monitored TLDs on any given IP address.
 * **Request Fields**  
   (See DomainTools Documentation for field details)
   * `query` :(Required)
+  * `days_back` : (Optional)
+  * `page` : (Optional)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -149,6 +153,11 @@ Searches the ownership (Whois) records of IP address allocations for specific se
 * **Request Fields**  
   (See DomainTools Documentation for field details)
   * `query` :(Required)
+  * `country` : (Optional)
+  * `server` : (Optional)
+  * `include_total_count` : (Optional)
+  * `page` : (Optional)
+  * `search_type` : (Optional)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -157,12 +166,20 @@ Searches the ownership (Whois) records of IP address allocations for specific se
 ## Iris
 
 Enables bulk enrichment of a list of domains with parsed domain and infrastructure profiles sourced from the Iris database. It also provides a multivariate search across several of the most commonly-used Iris data fields.
+Only available via user's Enterprise Membership for qualified Iris customers.
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/iris`
 * **Request Fields**  
-  (See DomainTools Documentation for field details)
-  * `query` :(Required)
+  (See DomainTools Documentation for field details).At least one of the following has to be specified.
+  * `domain` :(Required)
+  * `ip` : (Optional)
+  * `email` : (Optional)
+  * `nameserver_host` : (Optional)
+  * `nameserver_domain` : (Optional)
+  * `registrar` : (Optional)
+  * `registrant` : (Optional)
+  * `registrant_org` : (Optional)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -177,6 +194,8 @@ Searches the daily activity of all our monitored TLDs on any given name server.
 * **Request Fields**  
   (See DomainTools Documentation for field details)
   * `query` :(Required)
+  * `days_back` : (Optional)
+  * `page` : (Optional)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
