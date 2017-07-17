@@ -8,7 +8,7 @@ Provides basic domain name registration details and a preview of additional data
   * `/opendxl-domaintools/service/domaintools/domain_profile`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` : Domain name Ex domaintools.com (Required)
+  * `query` : (Required)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -22,7 +22,7 @@ Searches for domain names that match the specific request query string.
   * `/opendxl-domaintools/service/domaintools/domain_search`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` : (Required)
+  * `query` :(Required)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -36,7 +36,7 @@ Provides a list of domain names that are similar to the words in a request query
   * `/opendxl-domaintools/service/domaintools/domain_suggestions`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` : (Required)
+  * `query` :(Required)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -50,7 +50,7 @@ The Reverse IP API provides a list of domain names that share the same Internet 
   * `/opendxl-domaintools/service/domaintools/host_domains`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` : (Required)
+  * `ip` :(Required)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -64,7 +64,7 @@ The Reverse IP API provides a list of domain names that share the same Internet 
   * `/opendxl-domaintools/service/domaintools/reverse_ip`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` : (Required)
+  * `domain` : domain(Required)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -78,8 +78,22 @@ Provides a list of changes that have occurred in a Domain Name's registrar, IP a
   * `/opendxl-domaintools/service/domaintools/hosting_history`
 * **Request Fields**  
   (See DomainTools Documentation for field details)
-  * `query` : Domain name Ex domaintools.com (Required)
+  * `query` :(Required)
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
   * [API Documentation](https://www.domaintools.com/resources/api-documentation/hosting-history/)
+
+## IP Monitor
+
+Provides basic domain name registration details and a preview of additional data available from DomainTools membership and report products.
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/ip_monitor`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/ip-monitor/)
