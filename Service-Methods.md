@@ -154,3 +154,32 @@ Provides parsed information extracted from the raw Whois record.
 * **DomainTools Documentation**
   * [API Documentation](https://www.domaintools.com/resources/api-documentation/parsed-whois/)
 
+## PhishEye
+
+Provides programmatic access to daily monitor results from the DomainTools PhishEye product. 
+Also see [PhishEye Term List](PhishEye-Term-List) below
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/phisheye`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/phisheye/)
+
+## PhishEye Term List
+
+Provides a list of terms that are set up for this account. 
+
+* **DXL Request Topic**
+  * `/opendxl-domaintools/service/domaintools/phisheye_term_list`
+* **Request Fields**  
+  (See DomainTools Documentation for field details)
+  * `query` :(Required)
+* **Response Fields**
+  * See DomainTools Documentation
+* **DomainTools Documentation**
+  * [API Documentation](https://www.domaintools.com/resources/api-documentation/phisheye/)
+
