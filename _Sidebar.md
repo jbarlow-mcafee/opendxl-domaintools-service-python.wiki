@@ -20,5 +20,20 @@
     * [Profile](Service-Methods#domain-profile)
     * [Search](Service-Methods#domain-search)
     * [Suggestions](Service-Methods#domain-suggestions)
+    * [Host Domains](Service-Methods#host-domains)
+    * [Hosting History](Service-Methods#hosting-history)
+    * [Iris](Service-Methods#Iris)
   * IP
     * [Monitor](Service-Methods#ip-monitor)
+    * [Reverse IP](Service-Methods#reverse-ip)
+    * [IP Registrant Monitor](Service-Methods#ip-registrant-monitor)
+  * Account
+    * [Info](Service-Methods#account-information)
+  * Brand
+    * [Monitor](Service-Methods#brand-monitor)
+  * Name Server
+    * [Monitor](Service-Methods#name-server-monitor)
+  * PhishEye
+    * [Domain List](Service-Methods#phisheye-domain-list)
+    * [Domain List](Service-Methods#phisheye-term-list)
+
