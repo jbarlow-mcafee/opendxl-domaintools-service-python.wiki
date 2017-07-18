@@ -33,7 +33,18 @@
     * [Monitor](Service-Methods#brand-monitor)
   * Name Server
     * [Monitor](Service-Methods#name-server-monitor)
+    * [Reverse Name Server](Service-Methods#reverse-name-server)
   * PhishEye
     * [Domain List](Service-Methods#phisheye-domain-list)
-    * [Domain List](Service-Methods#phisheye-term-list)
+    * [Term List](Service-Methods#phisheye-term-list)
+  * General
+    * [Registrant Monitor](Service-Methods#registrant-monitor)
+    * [Reputation](Service-Methods#reputation)
+  * Whois
+    * [Reverse IP Whois](Service-Methods#reverse-ip-whois)
+    * [Reverse Whois](Service-Methods#reverse-whois)
+    * [Whois Lookup](Service-Methods#whois-lookup)
+    * [Whois History](Service-Methods#whois-history)
+
+
 
