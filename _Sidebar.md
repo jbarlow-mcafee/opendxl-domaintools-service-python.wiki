@@ -32,7 +32,7 @@
   * Brand
     * [Monitor](Service-Methods#brand-monitor)
   * Name Server
-    * [Monitor](Service-Methods#name-server-monitor)
+    * [Name Server Monitor](Service-Methods#name-server-monitor)
     * [Reverse Name Server](Service-Methods#reverse-name-server)
   * PhishEye
     * [Domain List](Service-Methods#phisheye-domain-list)
