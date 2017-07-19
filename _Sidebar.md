@@ -41,6 +41,7 @@
     * [Registrant Monitor](Service-Methods#registrant-monitor)
     * [Reputation](Service-Methods#reputation)
   * Whois
+    * [Parsed Whois](Service-Methods#parsed-whois)
     * [Reverse IP Whois](Service-Methods#reverse-ip-whois)
     * [Reverse Whois](Service-Methods#reverse-whois)
     * [Whois Lookup](Service-Methods#whois-lookup)
