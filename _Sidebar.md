@@ -28,7 +28,7 @@
     * [Reverse IP](Service-Methods#reverse-ip)
     * [IP Registrant Monitor](Service-Methods#ip-registrant-monitor)
   * Account
-    * [Info](Service-Methods#account-information)
+    * [Information](Service-Methods#account-information)
   * Brand
     * [Monitor](Service-Methods#brand-monitor)
   * Name Server
