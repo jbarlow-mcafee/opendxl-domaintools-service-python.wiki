@@ -1,4 +1,4 @@
-This page provides details regarding the service methods that are exposed by the DomainTools DXL Python Service. When a DXL Request message is received, each of these methods will invoke the corresponding DomainTools API method (via HTTPS) and return the result as a DXL Response message.
+This page provides details regarding the service methods that are exposed by the DomainTools DXL Python Service. When a `DXL Request` message is received, each of these methods will invoke the corresponding DomainTools API method (via HTTPS) and return the result as a `DXL Response` message.
 
 The service utilizes the [Python wrapper for the DomainTools API](https://github.com/DomainTools/api-python)
 
@@ -8,8 +8,8 @@ Provides a quick and easy way to get a snapshot of API product usage for an acco
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/account_information`
-* **Request Fields**  
-  * None
+* **Request Fields**
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -21,12 +21,13 @@ Searches across all new domain registrations worldwide, and return result sets c
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/brand_monitor`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `query` : (Required)
   * `exclude` : (Optional)
   * `domain_status` : (Optional)
   * `days_back` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -38,9 +39,10 @@ Provides basic domain name registration details and a preview of additional data
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/domain_profile`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `query` : (Required)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -52,7 +54,7 @@ Searches for domain names that match the specific request query string.
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/domain_search`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `query` : (Required)
   * `exclude_query` : (Optional)
@@ -65,6 +67,7 @@ Searches for domain names that match the specific request query string.
   * `anchor_left` : (Optional)
   * `anchor_right` : (Optional) 
   * `page` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -76,9 +79,10 @@ Provides a list of domain names that are similar to the words in a request query
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/domain_suggestions`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `query` : (Required)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -90,9 +94,10 @@ Provides a list of changes that have occurred in a Domain Name's registrar, IP a
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/hosting_history`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `query` : (Required)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -105,9 +110,11 @@ Also see [Reverse IP](#reverse-ip) below
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/host_domains`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `ip` : (Required)
+  * `limit` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -115,14 +122,15 @@ Also see [Reverse IP](#reverse-ip) below
 
 ## Reverse IP
 
-Provides a list of domain names that share the same Internet host (i.e. the same IP address). You can request an IP address directly, or you can provide a domain name; if you provide a domain name, the API will respond with the list of other domains that share the same IP.
+Provides a list of domain names that share the same Internet host (i.e. the same IP address).
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/reverse_ip`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `domain` : (Required)
   * `limit` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -134,11 +142,12 @@ Searches the daily activity of all our monitored TLDs on any given IP address.
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/ip_monitor`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `query` : (Required)
   * `days_back` : (Optional)
   * `page` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -150,14 +159,17 @@ Searches the ownership (Whois) records of IP address allocations for specific se
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/ip_registrant_monitor`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `query` : (Required)
+  * `days_back` : (Optional)
   * `country` : (Optional)
   * `server` : (Optional)
   * `include_total_count` : (Optional)
+  * `org` : (Optional)
   * `page` : (Optional)
   * `search_type` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -170,16 +182,18 @@ Only available via user's Enterprise Membership for qualified Iris customers.
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/iris`
-* **Request Fields**  
-  (See DomainTools Documentation for field details).At least one of the following has to be specified.
-  * `domain` : (Required)
+* **Request Fields**
+  (See DomainTools Documentation for field details). At least one of the
+  following has to be specified: `domain`, `ip`, `email`, `nameserver`,
+  `registrar`, `registrant`, `registrant_org`. 
+  * `domain` : (Optional)
   * `ip` : (Optional)
   * `email` : (Optional)
-  * `nameserver_host` : (Optional)
-  * `nameserver_domain` : (Optional)
+  * `nameserver` : (Optional)
   * `registrar` : (Optional)
   * `registrant` : (Optional)
   * `registrant_org` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -191,11 +205,12 @@ Searches the daily activity of all our monitored TLDs on any given name server.
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/name_server_monitor`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `query` : (Required)
   * `days_back` : (Optional)
   * `page` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -207,9 +222,10 @@ Provides parsed information extracted from the raw Whois record.
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/parsed_whois`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `query` : (Required)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -217,15 +233,16 @@ Provides parsed information extracted from the raw Whois record.
 
 ## PhishEye Domain List
 
-PhishEye Domain List returns domain results for monitored terms 
-Also see [PhishEye Term List](#PhishEye-Term-List) below
+PhishEye Domain List returns domain results for monitored terms. Also see
+[PhishEye Term List](#phisheye-term-list) below.
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/phisheye`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `query` : (Required)
   * `days_back` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -237,10 +254,11 @@ Provides a list of terms that are set up for this account.
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/phisheye_term_list`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `query` : (Required)
   * `include_inactive` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -252,12 +270,13 @@ Searches the ownership (Whois) records of domain names for specific search terms
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/registrant_monitor`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `query` : (Required)
   * `exclude` : (Optional)
   * `days_back` : (Optional)
   * `limit` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -265,14 +284,15 @@ Searches the ownership (Whois) records of domain names for specific search terms
 
 ## Reputation
 
-The Reputation API is only available via Enterprise Solutions team, and is not included in a membership.See DomainTools Documentation for more details
+The Reputation API is only available via Enterprise Solutions team, and is not included in a membership. See DomainTools Documentation for more details.
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/reputation`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
   * `query` : (Required)
-  * 'include_reasons': (Optional) 
+  * `include_reasons` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -284,15 +304,16 @@ Provides a list of IP ranges that are owned by an Organization.
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/reverse_ip_whois`
-* **Request Fields**  
-  (See DomainTools Documentation for field details). 
+* **Request Fields**
+  (See DomainTools Documentation for field details). Either `ip` or `query`
+  (but not both) must be specified.
   * `query` : (Required for lists of ranges)
   * `ip` : (Required for single IP result)
-  * 'country': (Optional)
-  * 'server': (Optional)
-  * 'include_total_count': (Optional)
-  * 'page': (Optional)
-  * 'ip_version': (Optional)
+  * `country` : (Optional)
+  * `server` : (Optional)
+  * `include_total_count` : (Optional)
+  * `page` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -304,10 +325,11 @@ Provides a list of domain names that share the same primary or secondary name se
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/reverse_name_server`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
-  * `limit` :(Optional)
+  * `query` : (Required)
+  * `limit` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -319,12 +341,13 @@ Provides a list of domain names that share the same Registrant Information.
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/reverse_whois`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
-  * `exclude` :(Optional)
-  * `scope` :(Optional)
-  * `mode` :(Optional)
+  * `query` : (Required)
+  * `exclude` : (Optional)
+  * `scope` : (Optional)
+  * `mode` : (Optional)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -336,9 +359,10 @@ Provides the ownership record for a domain name or IP address with basic registr
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/whois`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
+  * `query` : (Required)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
@@ -350,13 +374,11 @@ Provides a list of historic Whois records for a domain name.
 
 * **DXL Request Topic**
   * `/opendxl-domaintools/service/domaintools/whois_history`
-* **Request Fields**  
+* **Request Fields**
   (See DomainTools Documentation for field details)
-  * `query` :(Required)
+  * `query` : (Required)
+  * `format` : (Optional) Output format for response. Supported values are `json` and `xml`. Defaults to `json`.
 * **Response Fields**
   * See DomainTools Documentation
 * **DomainTools Documentation**
   * [API Documentation](https://www.domaintools.com/resources/api-documentation/whois-history/)
-
-
-
