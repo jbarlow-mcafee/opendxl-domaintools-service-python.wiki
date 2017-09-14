@@ -47,5 +47,28 @@
     * [Whois Lookup](Service-Methods#whois-lookup)
     * [Whois History](Service-Methods#whois-history)
 
+**Examples**
 
-
+  * Basic
+    * [Account Information](Basic-Account-Information)
+    * [Brand Monitor](Basic-Brand-Monitor)
+    * [Domain Profile](Basic-Domain-Profile)
+    * [Domain Search](Basic-Domain-Search)
+    * [Domain Suggestions](Basic-Domain-Suggestions)
+    * [Hosting History](Basic-Hosting-History)
+    * [Host Domains](Basic-Host-Domains)
+    * [IP Monitor](Basic-IP-Monitor)
+    * [IP Registrant Monitor](Basic-IP-Registrant-Monitor)
+    * [Iris](Basic-Iris)
+    * [Name Server Monitor](Basic-Name-Server-Monitor)
+    * [Parsed Whois](Basic-Parsed-Whois)
+    * [PhishEye Domain List](Basic-Phisheye-Domain-List)
+    * [PhishEye Term List](Basic-Phisheye-Term-List)
+    * [Registrant Monitor](Basic-Registrant-Monitor)
+    * [Reputation](Basic-Reputation)
+    * [Reverse IP](Basic-Reverse-IP)
+    * [Reverse IP Whois](Basic-Reverse-IP-Whois)
+    * [Reverse Name Server](Basic-Reverse-Name-Server)
+    * [Reverse Whois](Basic-Reverse-Whois)
+    * [Whois Lookup](Basic-Whois-Lookup)
+    * [Whois History](Basic-Whois-History)
