@@ -4,8 +4,8 @@ See the navigation bar on the right for an overview of the DomainTools DXL Pytho
 
 ## Overview
 
-The DomainTools DXL Python service exposes access to the [DomainTools API]
-(https://www.domaintools.com/resources/api-documentation/)
+The DomainTools DXL Python service exposes access to the
+[DomainTools API](https://www.domaintools.com/resources/api-documentation/)
 via the [Data Exchange Layer](http://www.mcafee.com/us/solutions/data-exchange-layer.aspx) (DXL) fabric.
 
 ## Installation
